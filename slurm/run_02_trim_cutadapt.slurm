@@ -8,7 +8,7 @@
 #SBATCH --time=1-00:00:00
 #SBATCH --output=logs/cutadapt_%j.out
 #SBATCH --error=logs/cutadapt_%j.err
-#SBATCH --mail-user=your_email@example.com
+#SBATCH --mail-user=sudeepthi@insti.com
 #SBATCH --mail-type=FAIL
 
 module load cutadapt
