@@ -1,0 +1,16 @@
+#!/bin/bash
+
+PROJECT="GSE164640"
+
+SRA_DIR="//Path/on/HPC/sra_files"
+FASTQ_DIR="/Path/on/HPC/fastq"
+TRIMMED_DIR="/Path/on/HPC/trimmed_fastq"
+ALIGN_DIR="/Path/on/HPC/alignment"
+
+HISAT2_INDEX="/Path/on/HPC/grch38_snp_tran/genome_snp_tran"
+
+THREADS=8
+MIN_LENGTH=18
+
+ADAPTER_R1="AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTA"
+ADAPTER_R2="AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC"
